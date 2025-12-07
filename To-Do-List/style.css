@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg,#153677,#4e085f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.todoapp{
+    width: 60%;
+    max-width: 500px;
+    border-radius: 10px;
+    background-color: #fff;
+    /* text-align: center; */
+}
+.todoapp h2 img{
+    height: 25px;
+    width: 25px;
+}
+.todoapp h2{
+    padding: 10px 20px ;
+}
+.input{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:  5px ;
+    margin: 0 10px;
+    /* background-color: red; */
+}
+.input input{
+    padding: 10px 20px;
+    border-radius: 5px;
+    /* border: none; */
+    width: 300px;
+    border: 1px solid grey;
+    outline: none;
+}
+.input button{
+    padding: 10px 20px;
+    border-radius: 25px;
+    background-color: orange;
+    color: #fff;
+    border: none;
+    outline: none;
+}
